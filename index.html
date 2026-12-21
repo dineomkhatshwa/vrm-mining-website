@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact VRM Mining in Middelburg, Mpumalanga.">
+  <title>VRM Mining | Middelburg, Mpumalanga</title>
+  <style>
+    :root {
+      --ink: #172126;
+      --muted: #657177;
+      --gold: #e0a52b;
+      --gold-dark: #bd8415;
+      --deep: #101b20;
+      --paper: #f5f6f4;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .topbar {
+      background: #0b1418;
+      color: #e8edef;
+      padding: 10px 6vw;
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    header {
+      background: var(--deep);
+      color: white;
+      padding: 22px 6vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 13px; text-decoration: none; }
+    .brand-mark {
+      width: 45px; height: 45px; border: 2px solid var(--gold);
+      display: grid; place-items: center; color: var(--gold);
+      font-weight: 900; font-size: 19px; letter-spacing: -2px;
+      transform: skew(-7deg);
+    }
+    .brand-name { font-size: 20px; font-weight: 800; letter-spacing: 1.5px; }
+    .brand-sub { display: block; color: #aab6ba; font-size: 10px; letter-spacing: 3px; margin-top: 1px; }
+    nav { display: flex; gap: 28px; align-items: center; }
+    nav a { color: #e8edef; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold); color: #111 !important; padding: 11px 18px;
+      font-weight: 700; border-radius: 3px;
+    }
+    .hero {
+      min-height: 520px;
+      background:
+        linear-gradient(90deg, rgba(8,17,21,.94) 0%, rgba(8,17,21,.78) 52%, rgba(8,17,21,.25) 100%),
+        url("https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=2000&q=85") center/cover;
+      color: white; display: flex; align-items: center; padding: 78px 6vw;
+    }
+    .hero-content { max-width: 720px; }
+    .eyebrow {
+      color: var(--gold); text-transform: uppercase; letter-spacing: 3px;
+      font-weight: 800; font-size: 12px;
+    }
+    h1 { font-size: clamp(42px, 6vw, 76px); line-height: 1.04; margin: 17px 0 22px; letter-spacing: -2px; }
+    .hero p { max-width: 590px; color: #d3dcdf; font-size: 18px; margin: 0 0 30px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 14px 21px; border-radius: 3px; text-decoration: none;
+      font-weight: 800; transition: .2s ease;
+    }
+    .btn-primary { background: var(--gold); color: #141414; }
+    .btn-primary:hover { background: #f0bd50; transform: translateY(-2px); }
+    .btn-outline { border: 1px solid rgba(255,255,255,.65); color: white; }
+    .btn-outline:hover { background: white; color: var(--deep); }
+    .intro {
+      padding: 78px 6vw; display: grid; grid-template-columns: 1fr 1fr;
+      gap: 55px; align-items: center; background: white;
+    }
+    .intro h2, .contact h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.12; margin: 12px 0 18px; }
+    .intro p { color: var(--muted); max-width: 620px; }
+    .feature-panel {
+      min-height: 290px; background: #e9ece9; padding: 34px;
+      border-left: 5px solid var(--gold); display: flex; flex-direction: column; justify-content: end;
+    }
+    .feature-panel strong { font-size: 28px; line-height: 1.2; max-width: 360px; }
+    .feature-panel span { color: var(--muted); margin-top: 12px; }
+    .contact { padding: 78px 6vw; background: #eef0ed; }
+    .contact-head { max-width: 650px; margin-bottom: 35px; }
+    .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .contact-card {
+      background: white; padding: 27px; border-top: 3px solid var(--gold);
+      min-height: 205px; box-shadow: 0 10px 30px rgba(17,32,38,.045);
+    }
+    .icon {
+      width: 40px; height: 40px; display: grid; place-items: center;
+      background: #fff4d9; color: #8d620d; border-radius: 50%;
+      font-size: 18px; margin-bottom: 16px;
+    }
+    .contact-card h3 { margin: 0 0 8px; font-size: 17px; }
+    .contact-card p { margin: 0; color: var(--muted); }
+    .contact-card a { text-decoration: none; font-weight: 700; }
+    .contact-card a:hover { color: var(--gold-dark); }
+    .hours { margin-top: 24px; padding: 21px 25px; background: var(--deep); color: white; display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+    .hours span { color: #c5d0d3; }
+    footer {
+      background: #0b1418; color: #aab6ba; padding: 25px 6vw;
+      display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; font-size: 13px;
+    }
+    footer strong { color: white; }
+    @media (max-width: 760px) {
+      .topbar { justify-content: center; text-align: center; }
+      header { align-items: flex-start; flex-direction: column; }
+      nav { width: 100%; flex-wrap: wrap; gap: 16px; }
+      .hero { min-height: 490px; padding-top: 65px; padding-bottom: 65px; }
+      .intro { grid-template-columns: 1fr; padding-top: 58px; padding-bottom: 58px; gap: 30px; }
+      .contact { padding-top: 58px; padding-bottom: 58px; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .hours { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>11 Mboni Street, Middelburg, Mpumalanga</span>
+    <span>Mon–Fri · 07:30–17:00</span>
+  </div>
+
+  <header>
+    <a class="brand" href="#home" aria-label="VRM Mining home">
+      <span class="brand-mark">VRM</span>
+      <span><span class="brand-name">VRM MINING</span><span class="brand-sub">MIDDELBURG · MPUMALANGA</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="https://wa.me/27663751301" target="_blank" rel="noopener">WhatsApp Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Middelburg, Mpumalanga</div>
+        <h1>VRM Mining</h1>
+        <p>Connect with VRM Mining. Our team is based in Middelburg, Mpumalanga and is available during business hours for enquiries.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/27663751301" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="btn btn-outline" href="tel:+27798977624">Call 079 897 7624</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <div>
+        <div class="eyebrow">About VRM Mining</div>
+        <h2>Based in the heart of Middelburg.</h2>
+        <p>VRM Mining is located at 11 Mboni Street, Middelburg, Mpumalanga. For enquiries, contact the team by WhatsApp or telephone during the listed business hours.</p>
+      </div>
+      <div class="feature-panel">
+        <strong>Local contact. Clear communication.</strong>
+        <span>Reach the VRM Mining team directly using the contact details below.</span>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-head">
+        <div class="eyebrow">Get in touch</div>
+        <h2>Contact VRM Mining</h2>
+        <p>For enquiries, use WhatsApp, call the office, or visit the Middelburg address.</p>
+      </div>
+      <div class="contact-grid">
+        <article class="contact-card">
+          <div class="icon">☎</div>
+          <h3>Call us</h3>
+          <p><a href="tel:+27798977624">079 897 7624</a></p>
+        </article>
+        <article class="contact-card">
+          <div class="icon">✉</div>
+          <h3>WhatsApp</h3>
+          <p><a href="https://wa.me/27663751301" target="_blank" rel="noopener">+27 66 375 1301</a></p>
+        </article>
+        <article class="contact-card">
+          <div class="icon">⌖</div>
+          <h3>Visit us</h3>
+          <p>11 Mboni Street<br>Middelburg, Mpumalanga</p>
+        </article>
+      </div>
+      <div class="hours">
+        <strong>Business hours</strong>
+        <span>Monday to Friday: 07:30–17:00</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span><strong>VRM MINING</strong> · Middelburg, Mpumalanga</span>
+    <span>© <span id="year">2026</span> VRM Mining. All rights reserved.</span>
+  </footer>
+</body>
+</html>
